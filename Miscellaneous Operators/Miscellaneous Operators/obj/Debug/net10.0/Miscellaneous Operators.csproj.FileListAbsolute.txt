@@ -1,0 +1,15 @@
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\obj\Debug\net10.0\Miscellaneous Operators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\obj\Debug\net10.0\Miscellaneous Operators.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\obj\Debug\net10.0\Miscellaneous Operators.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\obj\Debug\net10.0\Miscellaneous Operators.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\obj\Debug\net10.0\Miscellaneous Operators.sourcelink.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\bin\Debug\net10.0\Miscellaneous Operators.exe
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\bin\Debug\net10.0\Miscellaneous Operators.deps.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\bin\Debug\net10.0\Miscellaneous Operators.runtimeconfig.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\bin\Debug\net10.0\Miscellaneous Operators.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\bin\Debug\net10.0\Miscellaneous Operators.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\obj\Debug\net10.0\Miscellaneous Operators.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\obj\Debug\net10.0\refint\Miscellaneous Operators.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\obj\Debug\net10.0\Miscellaneous Operators.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\obj\Debug\net10.0\Miscellaneous Operators.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Miscellaneous Operators\Miscellaneous Operators\obj\Debug\net10.0\ref\Miscellaneous Operators.dll

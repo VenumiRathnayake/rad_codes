@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VICTUS\\Desktop\\GitHub C#rad_codes\\Arithmetic Operators\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{202ECEB1-40BB-4206-BCEB-5D63B6A54962}|Arithmetic Operators\\Arithmetic Operators.csproj|c:\\users\\victus\\desktop\\github c#rad_codes\\arithmetic operators\\arithmetic operators\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{202ECEB1-40BB-4206-BCEB-5D63B6A54962}|Arithmetic Operators\\Arithmetic Operators.csproj|solutionrelative:arithmetic operators\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\GitHub C#rad_codes\\Arithmetic Operators\\Arithmetic Operators\\Program.cs",
+              "RelativeDocumentMoniker": "Arithmetic Operators\\Program.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\GitHub C#rad_codes\\Arithmetic Operators\\Arithmetic Operators\\Program.cs",
+              "RelativeToolTip": "Arithmetic Operators\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:19:33.281Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\bin\Debug\net10.0\logical.exe
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\bin\Debug\net10.0\logical.deps.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\bin\Debug\net10.0\logical.runtimeconfig.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\bin\Debug\net10.0\logical.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\bin\Debug\net10.0\logical.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\obj\Debug\net10.0\logical.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\obj\Debug\net10.0\logical.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\obj\Debug\net10.0\logical.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\obj\Debug\net10.0\logical.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\obj\Debug\net10.0\logical.sourcelink.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\obj\Debug\net10.0\logical.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\obj\Debug\net10.0\refint\logical.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\obj\Debug\net10.0\logical.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\obj\Debug\net10.0\logical.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\logical\logical\obj\Debug\net10.0\ref\logical.dll

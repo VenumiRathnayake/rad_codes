@@ -1,0 +1,15 @@
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\bin\Debug\net10.0\Last Activity – Rectangle Area Program.exe
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\bin\Debug\net10.0\Last Activity – Rectangle Area Program.deps.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\bin\Debug\net10.0\Last Activity – Rectangle Area Program.runtimeconfig.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\bin\Debug\net10.0\Last Activity – Rectangle Area Program.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\bin\Debug\net10.0\Last Activity – Rectangle Area Program.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\obj\Debug\net10.0\Last Activity – Rectangle Area Program.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\obj\Debug\net10.0\Last Activity – Rectangle Area Program.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\obj\Debug\net10.0\Last Activity – Rectangle Area Program.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\obj\Debug\net10.0\Last Activity – Rectangle Area Program.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\obj\Debug\net10.0\Last Activity – Rectangle Area Program.sourcelink.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\obj\Debug\net10.0\Last Activity – Rectangle Area Program.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\obj\Debug\net10.0\refint\Last Activity – Rectangle Area Program.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\obj\Debug\net10.0\Last Activity – Rectangle Area Program.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\obj\Debug\net10.0\Last Activity – Rectangle Area Program.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Last Activity – Rectangle Area Program\Last Activity – Rectangle Area Program\obj\Debug\net10.0\ref\Last Activity – Rectangle Area Program.dll

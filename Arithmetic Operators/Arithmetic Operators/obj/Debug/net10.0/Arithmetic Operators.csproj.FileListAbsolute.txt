@@ -1,0 +1,15 @@
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\bin\Debug\net10.0\Arithmetic Operators.exe
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\bin\Debug\net10.0\Arithmetic Operators.deps.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\bin\Debug\net10.0\Arithmetic Operators.runtimeconfig.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\bin\Debug\net10.0\Arithmetic Operators.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\bin\Debug\net10.0\Arithmetic Operators.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\obj\Debug\net10.0\Arithmetic Operators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\obj\Debug\net10.0\Arithmetic Operators.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\obj\Debug\net10.0\Arithmetic Operators.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\obj\Debug\net10.0\Arithmetic Operators.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\obj\Debug\net10.0\Arithmetic Operators.sourcelink.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\obj\Debug\net10.0\Arithmetic Operators.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\obj\Debug\net10.0\refint\Arithmetic Operators.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\obj\Debug\net10.0\Arithmetic Operators.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\obj\Debug\net10.0\Arithmetic Operators.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Arithmetic Operators\Arithmetic Operators\obj\Debug\net10.0\ref\Arithmetic Operators.dll

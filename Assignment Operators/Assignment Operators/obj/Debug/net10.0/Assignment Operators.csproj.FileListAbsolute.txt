@@ -1,0 +1,15 @@
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\bin\Debug\net10.0\Assignment Operators.exe
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\bin\Debug\net10.0\Assignment Operators.deps.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\bin\Debug\net10.0\Assignment Operators.runtimeconfig.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\bin\Debug\net10.0\Assignment Operators.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\bin\Debug\net10.0\Assignment Operators.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\obj\Debug\net10.0\Assignment Operators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\obj\Debug\net10.0\Assignment Operators.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\obj\Debug\net10.0\Assignment Operators.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\obj\Debug\net10.0\Assignment Operators.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\obj\Debug\net10.0\Assignment Operators.sourcelink.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\obj\Debug\net10.0\Assignment Operators.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\obj\Debug\net10.0\refint\Assignment Operators.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\obj\Debug\net10.0\Assignment Operators.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\obj\Debug\net10.0\Assignment Operators.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Assignment Operators\Assignment Operators\obj\Debug\net10.0\ref\Assignment Operators.dll

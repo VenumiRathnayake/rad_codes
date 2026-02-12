@@ -1,0 +1,15 @@
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\bin\Debug\net10.0\Relational.exe
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\bin\Debug\net10.0\Relational.deps.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\bin\Debug\net10.0\Relational.runtimeconfig.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\bin\Debug\net10.0\Relational.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\bin\Debug\net10.0\Relational.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\obj\Debug\net10.0\Relational.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\obj\Debug\net10.0\Relational.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\obj\Debug\net10.0\Relational.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\obj\Debug\net10.0\Relational.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\obj\Debug\net10.0\Relational.sourcelink.json
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\obj\Debug\net10.0\Relational.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\obj\Debug\net10.0\refint\Relational.dll
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\obj\Debug\net10.0\Relational.pdb
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\obj\Debug\net10.0\Relational.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\GitHub C#rad_codes\Relational\Relational\obj\Debug\net10.0\ref\Relational.dll
